@@ -45,6 +45,7 @@ import { Agent200 } from '@agent200/core';
 
 const result = await Agent200.run({
     user: 'user_123',
+    model: 'openai/gpt-6.2-sol',
     input: 'What is on my calendar today?',
 });
 ```
