@@ -16,6 +16,7 @@
 
 <p align="center">
   <a href="https://www.agent200.com"><img src="https://img.shields.io/badge/Website-agent200.com-0b7a47?style=for-the-badge" alt="Website"></a>
+  <a href="https://docs.agent200.com"><img src="https://img.shields.io/badge/Docs-docs.agent200.com-0b7a47?style=for-the-badge" alt="Docs"></a>
   <a href="https://github.com/agent200ai"><img src="https://img.shields.io/badge/GitHub-agent200ai-181717?style=for-the-badge&logo=github" alt="GitHub organization"></a>
   <a href="https://github.com/agent200ai/agent200-node"><img src="https://img.shields.io/badge/Node.js_SDK-agent200--node-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js SDK"></a>
   <a href="https://www.npmjs.com/package/@agent200/core"><img src="https://img.shields.io/badge/npm-@agent200/core-cb3837?style=for-the-badge&logo=npm" alt="npm"></a>
@@ -49,6 +50,7 @@ const result = await Agent200.run({
 | | |
 |---|---|
 | 📦 **Node.js SDK** | [agent200ai/agent200-node](https://github.com/agent200ai/agent200-node): the code, the docs and the examples |
+| 📖 **Docs** | [docs.agent200.com](https://docs.agent200.com): guides, concepts and the API reference |
 | 🔑 **API key** | Create one in the [Agent200 dashboard](https://agent200.com/platform/apikeys/) |
 | 🧪 **Examples** | [Runnable examples](https://github.com/agent200ai/agent200-node/tree/main/examples) for `Agent200.run()`, the OpenAI Agents SDK and the Claude Agent SDK |
 | 🌐 **Website** | [www.agent200.com](https://www.agent200.com) |
