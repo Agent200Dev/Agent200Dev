@@ -11,7 +11,7 @@
 
 <p align="center">
   This is the account of the team behind <a href="https://www.agent200.com">Agent200</a>.<br>
-  We build and maintain Agent200's open-source SDKs, so developers can give their AI agents the apps they need.
+  We build and maintain Agent200's open-source SDKs, so developers can give their AI agents the <a href="https://www.agent200.com/connectors/">apps they need</a>.
 </p>
 
 <p align="center">
@@ -24,9 +24,11 @@
 
 ---
 
-### Build the agent. Access everything it needs.
+### Stop wiring loops. Start shipping agents.
 
-Agent200 gives AI agents the apps they work with: **Gmail, Google Calendar, Slack, Notion and more**. One SDK and one API key cover the tools, the sign-in and the execution.
+Agent200 runs your agentic loops, executes tools, connects apps, and handles user authentication. You bring the intelligence. We handle the execution.
+
+One SDK and one API key give your agents **[Gmail, Google Calendar, Slack, Notion and more](https://www.agent200.com/connectors/)**.
 
 - **Your users connect their own accounts.** The agent shares a Connect Link, the user signs in once, and Agent200 keeps the connection on its servers.
 - **Run the agent on Agent200, or in your own framework.** Call `Agent200.run()` for a result in one call, or give the tools to the OpenAI Agents SDK or the Claude Agent SDK.
@@ -51,8 +53,9 @@ const result = await Agent200.run({
 |---|---|
 | 📦 **Node.js SDK** | [agent200ai/agent200-node](https://github.com/agent200ai/agent200-node): the code, the docs and the examples |
 | 📖 **Docs** | [docs.agent200.com](https://docs.agent200.com): guides, concepts and the API reference |
-| 🔑 **API key** | Create one in the [Agent200 dashboard](https://agent200.com/platform/apikeys/) |
+| 🔑 **API key** | Create one in the [Agent200 Playground](https://agent200.com/platform/apikeys/) |
 | 🧪 **Examples** | [Runnable examples](https://github.com/agent200ai/agent200-node/tree/main/examples) for `Agent200.run()`, the OpenAI Agents SDK and the Claude Agent SDK |
+| 🔌 **Connectors** | [Every app your agents can use](https://www.agent200.com/connectors/) |
 | 🌐 **Website** | [www.agent200.com](https://www.agent200.com) |
 
 ### Get in touch
